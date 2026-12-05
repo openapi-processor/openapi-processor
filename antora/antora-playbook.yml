@@ -24,10 +24,6 @@ content:
       - 2025.3.x
       - 2025.2.x
       - 2025.1.x
-      - 2024.6.x
-      - 2024.5.x
-      - 2024.4.x
-      - 2024.3.x
 
   - url: https://github.com/openapi-processor/openapi-processor-micronaut
     start_path: docs
@@ -40,11 +36,11 @@ content:
 
   - url: https://github.com/openapi-processor/openapi-processor-maven
     start_path: docs
-    branches: [2026.1.x, 2024.1.x, 2021.1.x, 1.0.x]
+    branches: [2026.1.x, 2024.1.x, 2021.1.x]
 
   - url: https://github.com/openapi-processor/openapi-processor-gradle
     start_path: docs
-    branches: [2026.1.x, 2025.1.x, 2023.2.x, 2023.1.x, 2022.2.x, 2022.1.x]
+    branches: [2026.1.x, 2025.1.x, 2023.2.x, 2023.1.x, 2022.2.x]
 
   - url: https://github.com/openapi-processor/openapi-processor-samples
     start_path: docs
