@@ -15,6 +15,7 @@ content:
   - url: ../../openapi-processor-spring
     start_path: docs
     branches:
+      - 2026.4.x
       - 2026.3.x
       - 2026.2.x
       - 2026.1.x
@@ -23,17 +24,12 @@ content:
       - 2025.3.x
       - 2025.2.x
       - 2025.1.x
-      - 2024.6.x
-      - 2024.5.x
-      - 2024.4.x
-      - 2024.3.x
-      - 2024.2.x
       - master
 
   - url: ../../openapi-processor-micronaut
     start_path: docs
     branches:
-      - 2026.3.x
+      - 2026.4.x
       - master
 
   - url: ../../openapi-processor-json
@@ -42,11 +38,11 @@ content:
 
   - url: ../../openapi-processor-maven
     start_path: docs
-    branches: [2026.1.x, 2024.1.x, 2021.1.x, 1.0.x, master]
+    branches: [2026.1.x, 2024.1.x, 2021.1.x, master]
 
   - url: ../../openapi-processor-gradle
     start_path: docs
-    branches: [2026.2.x, 2026.1.x, 2025.1.x, 2023.2.x, 2023.1.x, 2022.2.x, 2022.1.x, master]
+    branches: [2026.2.x, 2026.1.x, 2025.1.x, 2023.2.x, 2023.1.x, 2022.2.x, master]
 
   - url: ../../openapi-processor-samples
     start_path: docs

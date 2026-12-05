@@ -1,0 +1,25 @@
+include::spring:ROOT:partial$vars.adoc[]
+
+== December 2026
+
+* openapi-processor-spring/micronaut 2026.4
+
+=== openapi-processor-spring: `Query` request mapping
+
+this release improves support for the OpenAPI 3.2 query http method.
+
+The OpenAPI query http method is now mapped to @RequestMapping(path = ...., method = RequestMethod.QUERY).
+
+IMPORTANT: RequestMethod.QUERY was introduced in Spring Framework 7.1 (=> Spring Boot 4.2). It will not compile with earlier Spring versions.
+
+=== openapi-processor-micronaut: `Query` mapping
+
+this release improves support for the OpenAPI 3.2 query http method.
+
+The OpenAPI query http method is now mapped to @Query(uri = ....).
+
+IMPORTANT: Query was introduced in Micronaut 5.2.0. It will not compile with earlier Micronaut versions.
+
+=== bad empty line in generated code
+
+it also fixes additional empty line when generating Javadoc on a property without description.
